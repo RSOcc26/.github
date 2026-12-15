@@ -98,6 +98,8 @@ deployable unit:
 
 **Quality**
 - Keep changes small and focused on the request; match the surrounding code.
+- Comment only what the code cannot say: why, a non-obvious constraint or a
+  contract. No comments that restate the code or teach the language.
 - Add or update tests with every behaviour change and run them before saying
   work is done. Report failures honestly.
 - Database changes go through a new versioned migration in `migrations/`;
